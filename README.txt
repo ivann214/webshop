@@ -1,0 +1,1 @@
+ivan kosovic verzija 1.0
